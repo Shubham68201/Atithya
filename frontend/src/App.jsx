@@ -1,4 +1,5 @@
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { Analytics } from "@vercel/analytics/react";
 
 import PublicLayout  from "./components/common/PublicLayout";
 import HomePage      from "./pages/public/HomePage";
@@ -27,6 +28,7 @@ export default function App() {
         {/* Catch-all → home */}
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
+      <Analytics />
     </BrowserRouter>
   );
 }
